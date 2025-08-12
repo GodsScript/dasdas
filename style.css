@@ -1,0 +1,117 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+   background: #dadbdb;
+   
+}
+*{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: geologica;
+            
+        }
+        .container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-left: 200px;
+           margin-right: 200px;
+           
+        }
+        .left{
+            margin-top: 180px;
+        }
+        .imahe{
+            margin-top: 180px;
+        }
+       .left h1{
+            font-weight: bold;
+            color: #0314ff;
+            font-size: 3rem;
+            text-shadow: 0 0 30px rgba(168, 255, 218, 0.3);
+        }
+        nav{
+        margin: 5px;
+        text-align: center;
+        }
+        .sub-text{
+            text-align: center;
+            color: #000000;
+        }
+        nav a{
+            text-decoration: none;
+            color: #000000;
+            padding: 10px;
+        }
+        .imahe img{
+        width: 280px;
+        transition: transform 0.5s ease; 
+        margin-bottom: 50px;
+        }
+        
+        .imahe img:hover{
+            transform: translateY(-10px);
+            cursor: pointer;
+        }
+        #int{
+            margin-left: 20px;
+            color: #000000;
+        }
+        #wave{
+            display: inline-block;
+            transition: transform 0.3s ease;
+        } 
+        #wave:hover{
+            cursor: pointer;
+            animation: hello-world 0.6s ;
+           
+        }
+@keyframes hello-world{
+    0%{transform:rotate(0deg); }
+    25%{transform:rotate(20deg); }
+    50%{transform:rotate(-15deg); }
+    75%{transform:rotate(20deg); }
+    100%{transform:rotate(0deg); }
+}
+nav a{
+    position: relative;
+}
+nav a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0%;
+    width: 0;
+    height: 2px;
+    background-color: grey;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+nav a:hover::after{
+    width: 100%;
+}
+#card{
+      background: rgba(15, 14, 14, 0.1);
+    margin-top: 50px;
+    border: 1px solid rgb(0, 0, 0);
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    -webkit-backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
+}
+section{
+    height: 100vh;
+}
+#navnd{
+    background-color: #dadbdb;
+    padding-top: 50px;
+}
+#aboutMe{
+    background-color: black;
+}
